@@ -1,0 +1,11 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "main": "server.js",
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "json-server": "0.17.4",
+    "jsonwebtoken": "^9.0.2"
+  }
+}
